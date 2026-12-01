@@ -4,7 +4,7 @@ import Image from "next/image";
 import { QRCodeSVG } from "qrcode.react";
 
 const DEFAULT_DOWNLOAD_URL =
-  "https://drive.google.com/file/d/1AngrsIpMWhFjmtal7mqraMSXvUX2iFZb/view?usp=sharing";
+  "https://drive.google.com/file/d/1cmnUzfKgKfRrj07KyA14DlD6MtQ2cprg/view?usp=sharing";
 
 export default function DownloadLanding() {
   const downloadUrl =
